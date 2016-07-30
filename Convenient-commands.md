@@ -4,4 +4,5 @@
 
 ### Env variables
 `heroku config`  
-`heroku config:get REDISCLOUD_URL`
+`heroku config:get REDISCLOUD_URL`  
+`heroku config:set GITHUB_USERNAME=joesmith`
