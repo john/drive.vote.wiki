@@ -1,0 +1,23 @@
+## System
+1. Install RVM or your favorite ruby manager
+1. `rvm install 2.2.5` or similar. Use 2.2.x for parity with production
+1. Install homebrew: `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+1. `brew install gcc redis postgres`
+  1. Follow homebrew instructions to auto-start redis and postgres at login.
+1. Open `/etc/hosts` and add the line `127.0.0.1 local.drive.vote`
+
+## App
+1. Clone [drive.vote](https://github.com/john/drive.vote)
+1. `cd drive.vote`
+1. Set up a local .env file
+1. Install bundler: `gem install bundler`
+1. Bundle gems: `bundle install`
+1. Set up local db:
+  1. `bundle exec rake db:create`
+  1. `bundle exec rake db:migrate`
+
+## TODO:  
+1. Instructions for email preview
+1. How to create a local user with admin privileges
+1. Style guidelines
+1. Policy for commits, PRs, code review, etc
