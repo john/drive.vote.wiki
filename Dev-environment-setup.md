@@ -1,3 +1,10 @@
+_Drive the Vote_ is a Rails 5 app, using: 
+* a Postgres data store
+* Sidekiq/redis for asynchronous jobs
+* RSpec tests
+* Haml/Sass templates & CSS
+* Bootstrap JS/CSS framework
+
 ## System
 1. Install RVM or your favorite ruby manager
 1. `rvm install 2.2.5` or similar. Use 2.2.x for parity with production
