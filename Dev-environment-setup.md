@@ -17,7 +17,8 @@
   1. `bundle exec rake db:migrate`
 
 ## TODO:  
-1. Instructions for email preview
 1. How to create a local user with admin privileges
+1. How to run Sidekiq
+1. Instructions for email preview
 1. Style guidelines
 1. Policy for commits, PRs, code review, etc
