@@ -1,5 +1,5 @@
 ### Database
-`heroku pg:reset DATABASE`  
+`heroku pg:reset DATABASE` <-- be careful, destructive  
 `heroku run rake db:migrate`  
 
 ### Env variables
