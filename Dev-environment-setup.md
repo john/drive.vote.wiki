@@ -23,6 +23,7 @@ _Drive the Vote_ is a Rails 5 app, using:
   1. Create db user: `createuser -drs postgres` 
   1. `bundle exec rake db:create`
   1. `bundle exec rake db:migrate`
+1. Run dev server: `rails s`
 
 ## TODO:  
 1. How to create a local user with admin privileges
