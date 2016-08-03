@@ -20,6 +20,7 @@ _Drive the Vote_ is a Rails 5 app, using:
 1. Install bundler: `gem install bundler`
 1. Bundle gems: `bundle install`
 1. Set up local db:
+  1. Create db user: `createuser -drs postgres` 
   1. `bundle exec rake db:create`
   1. `bundle exec rake db:migrate`
 
