@@ -25,9 +25,16 @@ _Drive the Vote_ is a Rails 5 app, using:
   1. `bundle exec rake db:migrate`
 1. Run dev server: `rails s`
 
+## To Send Emails in Local Dev
+1. Add following to .env file:
+
+  ```bash
+  SEND_GRID_USER_NAME=XXX # Only required for sending emails
+  SEND_GRID_PASSWORD=XXX # Only required for sending emails
+  ```
+1. In separate terminal, run Sidekiq: `bundle exec sidekiq`
+
 ## TODO:  
 1. How to create a local user with admin privileges
-1. How to run Sidekiq
-1. Instructions for email preview
 1. Style guidelines
 1. Policy for commits, PRs, code review, etc
