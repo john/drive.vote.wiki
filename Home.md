@@ -1,6 +1,5 @@
-[Slack channel](https://devprogress.slack.com/messages/hillrides/)
+## Other resources
 
-Asana projects:
-[Tasks](https://app.asana.com/0/147115791065973/list)
-[Ideas](https://app.asana.com/0/161762512363145/list)
-
+* [Project Slack channel](https://devprogress.slack.com/messages/proj-drive-the-vote/)
+* [Dev Slack channel](https://devprogress.slack.com/messages/dev-drive-the-vote/)
+* [Waffle project](https://waffle.io/john/drive.vote)
