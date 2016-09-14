@@ -6,8 +6,10 @@ Make sure 'United States' is selected, put the area code into the 'Number' box, 
 
 You should get a bunch of numbers to choose from, for $1/mo each. Pick one with the correct area code that seems memorable, and click 'Buy', then on the confirmation screen 'Buy This Number'. Once the purchase is confirmed, click 'Setup number'.
 
-On the next page, scroll down to the 'Messaging' section.
+On the next page:
+- Scroll down to the 'Messaging' section.
 - Leave 'Configure with' set to 'Webhooks/TwiML'.
-- Under 'A message comes in', leave the dropdown on 'Webhook', and in the text box past in 'https://drive.vote/api/1/twilio/sms'. Hit 'Save'.
+- Under 'A message comes in', leave the dropdown on 'Webhook', and in the text box past in 'https://drive.vote/api/1/twilio/sms'.
+- Hit 'Save'.
 
 That's it! You can now [Create a Ride Zone](Creating-a-Ride-Zone) to use your new number.
