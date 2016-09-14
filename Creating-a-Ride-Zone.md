@@ -7,10 +7,9 @@ Complete documentation [here}(https://github.com/john/drive.vote/wiki/Buying-and
 ## Create the DtV account
 A DtV administrator can create a ride zone [here](https://drive.vote/admin/ride_zones). The RZ name will appear on the top of their dispatch page, the slug should be all lowercase with no spaces--it's used in the URL, ie, /dispatch/toledo_oh. Be sure to add the name and info for the ride zone administrator at the local level, so that in addition to creating the ride zone, a user account is created for them.
 
-## Add dispatchers and drivers (wip)
-- Each ride zone has a dispatch page
-- Each dispatch page has a link to a page where volunteer drivers can sign up for that specific ride zone
-- Each dispatch page has a link to a page where voters can schedule rides for that RZ
-- Still need an admin page just for RZ admins, only show them their own options
-- Document promoting unassigned drivers to full drivers
-- Document making someone a dispatcher (editing the RZ, though maybe it needs its own page)
+## Add users
+Ride zones have three classes of internal users: dispatchers, and drivers, and admins. There's a one-to-many relationship between dispatchers and drivers: the dispatcher monitors the system, texts with voters when a request isn't handled automatically or directly by a driver, and make sure all ride requests are handled. They have a web app where they can see voters and drivers, and through which they can text directly with voters. You can read more about the dispatcher app [here](Using-the-Dispatcher-App)
+
+Drivers are available to pick up voters, either for pre-scheduled rides, or on-demand as requests come in. They have a mobile web app designed for use on a phone, which shows them nearby ride requests they can take, and which lets them know when a dispatcher has assigned a ride to them. The driver app also regularly reports the driver's location back to the dispatcher, so that dispatchers can match drivers to voters based on proximity. Drivers can use the app to mark themselves as on or off duty. You can read more about the driver app [here](Using-the-Driver-App)
+
+Admins can add new users and edit things like the zone's name and Twilio number. It's possible for a user to be any combination of admin, dispatcher, and driver.
