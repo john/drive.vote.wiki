@@ -14,7 +14,7 @@ Potential states (Issue #262):
 * UT
 * IL
 
-* Registration
+Registration
 | Test case | Last Date Ran | Engineer  |
 | ------------- |:-------------:| -----:|
 |       |  |  |
