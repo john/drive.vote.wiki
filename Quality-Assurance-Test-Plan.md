@@ -31,7 +31,7 @@ Roles include:
 * Super Admin - Authenticated user that is able to control various aspects of DtV and its data
 
 Registration
-| Test case | Last Date Ran | Engineer  |
+|   Test case   |   Last Date Ran   |   Engineer   |
 | ------------- |:-------------:| -----:|
 |       |  |  |
 |       |       |    |
