@@ -6,20 +6,9 @@ Testing should ensure that create, reload, update, and delete (CRUD) functionali
 
 # General information
 
-## States
-The DtV app will support the following states:
-* FL
-* GA
-* NV
-* OH
-* PE
-* WI
-
-Potential states that may be supported (Issue #262):
-* NH
-* MO
-* UT
-* IL
+## API
+* https://dev.drive.vote/api/1/ride_zones/[#]/conversations
+* https://dev.drive.vote/api/1/ride_zones/[#]/drivers
 
 ## Roles
 
@@ -29,6 +18,7 @@ Roles include:
 * Dispatcher - Authenticated user that is coordinating a ride zone
 * Admin - Authenticated user that is managing ride zones
 * Super Admin - Authenticated user that is able to control various aspects of DtV and its data
+* Voter - Authenticated user that is looking for a free ride
 
 Registration
 
