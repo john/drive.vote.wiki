@@ -20,5 +20,7 @@ Roles include:
 * Super Admin - Authenticated user that is able to control various aspects of DtV and its data
 * Voter - Authenticated user that is looking for a free ride
 
-Registration
+## Quick Things To Do For testing
+1. Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
+
 
