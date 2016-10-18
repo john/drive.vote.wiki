@@ -23,4 +23,7 @@ Roles include:
 ## Quick Things To Do For testing
 1. Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
 
+## X-Code and Simulator
+The following link may be beneficial: http://www.macinstruct.com/node/494
 
+Depending on what version of X-Code you are using Simulator may have moved from [package contents] > Applications to [package contents] > Developer > Applications
