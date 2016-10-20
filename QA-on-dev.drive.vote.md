@@ -7,7 +7,7 @@ To set up dev.drive.vote so that you can use it to do end-to-end QA, testing int
 - Create a driver user for the same ride zone. You can use the volunteer sign up for that every ride zone--here's the one for LV: https://dev.drive.vote/volunteer_to_drive/las_vegas
 
 ## Log in
-- Log into the dispatcher app with the dispatcher user at https://dev.drive.vote/, you'll see a link to the dispatch app at upper right.
+- Log into the dispatcher app with the dispatcher user at https://dev.drive.vote/, you'll see a link to the dispatch app at upper right, which should open the dispatch page for Las Vegas in another tab: https://dev.drive.vote/dispatch/las_vegas.
 - In a different browser (or an incognito window) log into the driver app using that user at https://dev.drive.vote/driving. If you're already logged in as that user you should see a link to the driving app in the upper right.
   - Even better would be to use a phone simulator like the one that comes with Xcode. You can't use a real phone unless you're in Las Vegas, since you'll need to spoof your location.
   - In driver app window (or simulator) set it up to spoof a Las Vegas location. In the Xcode iPhone simulator this can be done under the "Debug -> Location -> Custom Location" option
