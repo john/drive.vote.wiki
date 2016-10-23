@@ -13,7 +13,8 @@ To set up dev.drive.vote so that you can use it to do end-to-end QA, testing int
   - In driver app window (or simulator) set it up to spoof a Las Vegas location. In the Xcode iPhone simulator this can be done under the "Debug -> Location -> Custom Location" option
   - You can use the Chrome console to enable 'device mode' for better mobile testing: https://developers.google.com/web/tools/chrome-devtools/device-mode/
   - You can spoof you location in Chrome--see the screenshot below. Once you open 'sensors,' select 'Custom Location' in the 'Geolocation' dropdown The lat/lng of Las Vegas is 36.1699/-115.1398.
-- Using either your phone or a messaging app like Apple Messages, text a ride request to the dev Las Vegas ride zone phone number, (702) 489-0894
+- Using either your phone or a messaging app like iMessages, text a ride request to the dev Las Vegas ride zone phone number, (702) 489-0894.
+  - You can configure iMessages to use your phone number, which makes QA easier. Follow the instruction in this [Apple Support article](https://support.apple.com/en-us/HT201349).
 
 ### QA
 - You should be able to interact with the bot, and simultaneously see the conversation and messages appear in the driver app, as well as the ride once it's created. You should also see voter & driver pins on the map.
