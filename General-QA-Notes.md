@@ -6,9 +6,6 @@ Testing should ensure that create, reload, update, and delete (CRUD) functionali
 
 # General information
 
-## API
-* https://dev.drive.vote/api/1/ride_zones/[#]/conversations
-* https://dev.drive.vote/api/1/ride_zones/[#]/drivers
 
 ## Roles
 
@@ -31,3 +28,8 @@ Depending on what version of X-Code you are using Simulator may have moved from 
 * * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
 * Florida 5th cd
 * * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
+
+
+## API
+* https://dev.drive.vote/api/1/ride_zones/[#]/conversations
+* https://dev.drive.vote/api/1/ride_zones/[#]/drivers
