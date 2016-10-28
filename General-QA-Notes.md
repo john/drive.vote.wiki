@@ -7,14 +7,14 @@ Testing should ensure that create, reload, update, and delete (CRUD) functionali
 # General information
 ## Sites that need testing
 * Drive to Vote (Development)
-* * https://dev.drive.vote
-* * This is the test site. All testing should be done on this site.
+ * https://dev.drive.vote
+ * This is the test site. All testing should be done on this site.
 * Drive to Vote (Production)
-* * https://www.drive.vote
-* * This is production site; at this time no testing should be performed on this site.
+ * https://www.drive.vote
+ * This is production site; at this time no testing should be performed on this site.
 * Drive to Vote - Information
-* * https://info.drive.vote
-* * This site contains information about dev.drive.vote
+ * https://info.drive.vote
+ * This site contains information about dev.drive.vote
 
 ## Roles
 
