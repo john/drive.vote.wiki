@@ -34,9 +34,9 @@ The following link may be beneficial: http://www.macinstruct.com/node/494
 
 Depending on what version of X-Code you are using Simulator may have moved from [package contents] > Applications to [package contents] > Developer > Applications
 * Las Vegas, NV
-* * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
+ * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
 * Florida 5th cd
-* * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
+ * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
 
 
 ## API
