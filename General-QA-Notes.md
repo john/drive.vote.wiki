@@ -11,10 +11,10 @@ Testing should ensure that create, reload, update, and delete (CRUD) functionali
  * This is the test site. All testing should be done on this site.
 * Drive to Vote (Production)
  * https://www.drive.vote
- * This is production site; at this time no testing should be performed on this site.
+ * This is production site; at this time no testing should be performed on this site. Only spot checks can be performed by express permission from John McGrath.
 * Drive to Vote - Information
  * https://info.drive.vote
- * This site contains information about dev.drive.vote
+ * This site contains information about dev.drive.vote. The should be no testing performed on this site.
 
 ## Roles
 
