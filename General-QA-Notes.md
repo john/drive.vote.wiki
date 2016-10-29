@@ -11,6 +11,9 @@ There are two (2) labels for tracking QA testing:
 
 If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results.
 
+The following query will show issues that are closed that need to be tested:
+* is:issue is:closed label:"QA required" 
+
 
 # General information
 ## Scope of Sites
