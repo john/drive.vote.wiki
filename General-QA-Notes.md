@@ -2,6 +2,13 @@ The following outlines testing for the Drive The Vote (DtV).
 
 Testing should ensure that create, reload, update, and delete (CRUD) functionality works.
 
+## Git Labels
+There are two (2) labels for tracking QA testing:
+* QA required
+ * This label informs the developers and QA engineers that test should be performed after an issue is resolved. The steps to verify an issue should be included in the Expected Results.
+* QA verified
+ * Typically a bug that is already closed and fixes in place. This label is used once a issue is verified using the Expected Results. 
+If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results.
 
 
 # General information
