@@ -40,7 +40,8 @@ Roles include:
 ## Quick Things To Do For testing
 ### Bot & Voter/Rider Communication
 Fifteen (15) minutes before a pick the bot will text the driver/voter. The following interactions should be check:
-Confirmation
+
+**Confirmation**
 * Test sending the following message from the voter/ride account:
  * "1"
  * "Confirm"
@@ -48,7 +49,8 @@ Confirmation
  * Upon confirmation the voter/rider should get a text message informing them the a driver will be assigned 
  * The dispatch app conversation will track the response from the voter/app
  * The dispatch app will have an alert informing them a driver should be assigned
-Reschedule
+
+** Reschedule **
 * Test sending the following message from the voter/ride account:
  * "2"
  * "Reschedule"
@@ -56,7 +58,8 @@ Reschedule
  * Upon sending request to reschedule the voter/rider should get a text message informing them how to change pick up time 
  * The dispatch app conversation will track the response from the voter/app
  * The dispatch app will have an alert informing them a driver may not be needed and the pick up time may change
-Cancel
+
+** Cancel **
 * Test sending the following message from the voter/ride account:
  * "3"
  * "Cancel"
@@ -64,7 +67,8 @@ Cancel
   * Upon sending request to cancel the voter/rider should get a text message informing them the ride is canceled
   * The dispatch app conversation will track the response from the voter/app
   * The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
-Speak to someone
+
+** Speak to someone **
 * Test sending the following message from the voter/ride account:
  * "4"
  * "Speak"
