@@ -39,6 +39,15 @@ Roles include:
 
 ## Quick Things To Do For testing
 ### Bot & Voter/Rider Communication
+
+When a voter signs up for a ride the bot will send a text and email to voter. 
+
+**Scheduling a ride**
+* Verify each of the following:
+ * Upon scheduling a ride the voter should get a text message informing them they are signed up 
+
+
+
 Fifteen (15) minutes before a pick the bot will text the driver/voter. The following interactions should be check:
 
 **Confirmation**
