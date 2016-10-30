@@ -22,10 +22,10 @@ The following query will show issues that are closed that need to be tested:
  * This is the test site. All testing should be done on this site.
 * Drive to Vote (Production)
  * https://www.drive.vote
- * This is production site; at this time no testing should be performed on this site. Only spot checks can be performed by express permission from John McGrath.
+ * This is production site; no testing should be performed on this site. Only spot checks can be performed by express permission from John McGrath.
 * Drive to Vote - Information
  * https://info.drive.vote
- * This site contains information about dev.drive.vote. The should be no testing performed on this site.
+ * This site contains information about dev.drive.vote. There should be no testing performed on this site.
 
 ## Roles
 
@@ -40,38 +40,40 @@ Roles include:
 ## Quick Things To Do For testing
 ### Bot & Voter/Rider Communication
 Fifteen (15) minutes before a pick the bot will text the driver/voter. The following interactions should be check:
-* Confirmation
- * Test sending the following message from the voter/ride account:
-  * "1"
-  * "Confirm"
- * Verify each of the following:
-  * Upon confirmation the voter/rider should get a text message informing them the a driver will be assigned 
+Confirmation
+* Test sending the following message from the voter/ride account:
+ * "1"
+ * "Confirm"
+* Verify each of the following:
+ * Upon confirmation the voter/rider should get a text message informing them the a driver will be assigned 
+ * The dispatch app conversation will track the response from the voter/app
+ * The dispatch app will have an alert informing them a driver should be assigned
+Reschedule
+* Test sending the following message from the voter/ride account:
+ * "2"
+ * "Reschedule"
+* Verify each of the following:
+ * Upon sending request to reschedule the voter/rider should get a text message informing them how to change pick up time 
+ * The dispatch app conversation will track the response from the voter/app
+ * The dispatch app will have an alert informing them a driver may not be needed and the pick up time may change
+Cancel
+* Test sending the following message from the voter/ride account:
+ * "3"
+ * "Cancel"
+* Verify each of the following:
+  * Upon sending request to cancel the voter/rider should get a text message informing them the ride is canceled
   * The dispatch app conversation will track the response from the voter/app
-  * The dispatch app will have an alert informing them a driver should be assigned
-* Reschedule
- * Test sending the following message from the voter/ride account:
-  * "2"
-  * "Reschedule"
- * Verify each of the following:
-  * Upon sending request to reschedule the voter/rider should get a text message informing them how to change pick up time 
+  * The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
+Speak to someone
+* Test sending the following message from the voter/ride account:
+ * "4"
+ * "Speak"
+* Verify each of the following:
+  * Upon sending request to speak to someone the voter/rider should get a text message informing them the voter/rider would like to speak to someone
   * The dispatch app conversation will track the response from the voter/app
-  * The dispatch app will have an alert informing them a driver may not be needed and the pick up time may change
-* Cancel
- * Test sending the following message from the voter/ride account:
-  * "3"
-  * "Cancel"
- * Verify each of the following:
-   * Upon sending request to cancel the voter/rider should get a text message informing them the ride is canceled
-   * The dispatch app conversation will track the response from the voter/app
-   * The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
-* Speak to someone
- * Test sending the following message from the voter/ride account:
-  * "4"
-  * "Speak"
- * Verify each of the following:
-   * Upon sending request to speak to someone the voter/rider should get a text message informing them the voter/rider would like to speak to someone
-   * The dispatch app conversation will track the response from the voter/app
-   * The dispatch app will leave the voter/driver in the "Need Driver" tab
+  * The dispatch app will leave the voter/driver in the "Need Driver" tab
+
+
 
 ### Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
