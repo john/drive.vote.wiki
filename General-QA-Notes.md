@@ -103,6 +103,7 @@ Out of bounds testing should be performed testing scenarios including:
 * Texting after a cancelled ride
 * cancelling multiple times
 * and other beneficial texts that may impact bot performance and functionality
+* testing should also be done in spanish
 
 If you are experiencing issues and not receiving text messages, you may have been blacklisted. From your voter cell message "START" to the ride zone number. 
 
