@@ -41,8 +41,16 @@ Testing should ensure that create, reload, update, and delete (CRUD) functionali
 
 ## Bot & Voter/Rider Communication
 
+To test bot and voter communication the following accounts will be required:
+1. Voter - unique (cell) number and email address
+2. Driver - unique (cell) number and email address
+3. Admin, Super Admin, or Dispatch - an account to access the ride zone's dispatch mode.
+
+
 ### Scheduling
 When a voter signs up for a ride the bot will send a text and email to voter. 
+
+If the address field for the voter is let blank or malformed at the time of scheduling a ride it will set the bot down a different path. These scenarios should be tested.
 
 **Scheduling a ride**
 * Verify each of the following:
