@@ -13,7 +13,6 @@ The following query will show issues that are closed that need to be tested:
 * is:issue is:closed label:"QA required" 
 
 
-General information
 #Scope of Sites
 * Drive to Vote (Development)
  * https://dev.drive.vote
