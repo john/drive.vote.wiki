@@ -50,7 +50,7 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
  * The dispatch app conversation will track the response from the voter/app
  * The dispatch app will have an alert informing them a driver should be assigned
 
-** Reschedule **
+**Reschedule**
 * Test sending the following message from the voter/ride account:
  * "2"
  * "Reschedule"
@@ -59,7 +59,7 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
  * The dispatch app conversation will track the response from the voter/app
  * The dispatch app will have an alert informing them a driver may not be needed and the pick up time may change
 
-** Cancel **
+**Cancel**
 * Test sending the following message from the voter/ride account:
  * "3"
  * "Cancel"
@@ -68,7 +68,7 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
   * The dispatch app conversation will track the response from the voter/app
   * The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
 
-** Speak to someone **
+**Speak to someone**
 * Test sending the following message from the voter/ride account:
  * "4"
  * "Speak"
@@ -77,6 +77,11 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
   * The dispatch app conversation will track the response from the voter/app
   * The dispatch app will leave the voter/driver in the "Need Driver" tab
 
+Out of bounds testing should be performed testing scenarios including:
+* Voter/rider texting when bot not expecting communication - e.g. like a random "hi"
+* Texting after a cancelled ride
+* cancelling multiple times
+* and other beneficial texts that may impact bot performance and functionality
 
 
 ### Roles
