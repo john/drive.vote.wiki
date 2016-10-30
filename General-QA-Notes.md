@@ -15,8 +15,8 @@ The following query will show issues that are closed that need to be tested:
 * is:issue is:closed label:"QA required" 
 
 
-# General information
-## Scope of Sites
+General information
+#Scope of Sites
 * Drive to Vote (Development)
  * https://dev.drive.vote
  * This is the test site. All testing should be done on this site.
@@ -27,7 +27,7 @@ The following query will show issues that are closed that need to be tested:
  * https://info.drive.vote
  * This site contains information about dev.drive.vote. There should be no testing performed on this site.
 
-## Roles
+# Roles
 
 Roles include:
 * Unauthenticated user - this is a casual browser that is no logged in
@@ -37,9 +37,11 @@ Roles include:
 * Super Admin - Authenticated user that is able to control various aspects of DtV and its data
 * Voter - Authenticated user that is looking for a free ride
 
-## Quick Things To Do For testing
-### Bot & Voter/Rider Communication
+# Quick Things To Do For testing
 
+## Bot & Voter/Rider Communication
+
+### Scheduling
 When a voter signs up for a ride the bot will send a text and email to voter. 
 
 **Scheduling a ride**
@@ -47,6 +49,7 @@ When a voter signs up for a ride the bot will send a text and email to voter.
  * Upon scheduling a ride the voter should get a text message informing them they are signed up 
 
 
+### Reminder of ride
 
 Fifteen (15) minutes before a pick the bot will text the driver/voter. The following interactions should be check:
 
@@ -93,10 +96,10 @@ Out of bounds testing should be performed testing scenarios including:
 * and other beneficial texts that may impact bot performance and functionality
 
 
-### Roles
+## Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
 
-## X-Code and Simulator
+# X-Code and Simulator
 The following link may be beneficial: http://www.macinstruct.com/node/494
 
 Depending on what version of X-Code you are using Simulator may have moved from [package contents] > Applications to [package contents] > Developer > Applications
