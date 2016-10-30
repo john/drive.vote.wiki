@@ -1,7 +1,5 @@
 The following outlines testing for the Drive The Vote (DtV).
 
-Testing should ensure that create, reload, update, and delete (CRUD) functionality works.
-
 ## Git Labels
 There are two (2) labels for tracking QA testing:
 * QA required
@@ -38,6 +36,9 @@ Roles include:
 * Voter - Authenticated user that is looking for a free ride
 
 # Quick Things To Do For testing
+
+Testing should ensure that create, reload, update, and delete (CRUD) functionality works.
+
 
 ## Bot & Voter/Rider Communication
 
