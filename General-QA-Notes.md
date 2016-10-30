@@ -61,17 +61,17 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
   * "3"
   * "Cancel"
  * Verify:
-  1. Upon sending request to cancel the voter/rider should get a text message informing them the ride is canceled
-  2. The dispatch app conversation will track the response from the voter/app
-  3. The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
+   1. Upon sending request to cancel the voter/rider should get a text message informing them the ride is canceled
+   2. The dispatch app conversation will track the response from the voter/app
+   3. The dispatch app will remove the voter/rider the "Need Driver" tab to the the "Inactive" tab
 * Speak to someone
  * Test sending the following message from the voter/ride account:
   * "4"
   * "Speak"
  * Verify:
-  1. Upon sending request to speak to someone the voter/rider should get a text message informing them the voter/rider would like to speak to someone
-  2. The dispatch app conversation will track the response from the voter/app
-  3. The dispatch app will leave the voter/driver in the "Need Driver" tab
+   1. Upon sending request to speak to someone the voter/rider should get a text message informing them the voter/rider would like to speak to someone
+   2. The dispatch app conversation will track the response from the voter/app
+   3. The dispatch app will leave the voter/driver in the "Need Driver" tab
 
 ### Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
