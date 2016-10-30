@@ -38,7 +38,19 @@ Roles include:
 * Voter - Authenticated user that is looking for a free ride
 
 ## Quick Things To Do For testing
-1. Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
+### Bot & Voter/Rider Communication
+Fifteen (15) minutes before a pick the bot will text the driver/voter. The following interactions should be check:
+1. Confirmation or each response:
+ * "1"
+ * "Confirm"
+ * Verify:
+  * Upon confirmation the voter/rider should get a text message informing them the a driver will be assigned 
+  * The dispatch app conversation will track the response from the voter/app
+  * The dispatch app will have an alert informing them a driver should be assigned
+2. Reschedule:
+
+### Roles
+Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
 
 ## X-Code and Simulator
 The following link may be beneficial: http://www.macinstruct.com/node/494
