@@ -104,6 +104,8 @@ Out of bounds testing should be performed testing scenarios including:
 * cancelling multiple times
 * and other beneficial texts that may impact bot performance and functionality
 
+If you are experiencing issues and not receiving text messages, you may have been blacklisted. From your voter cell message "START" to the ride zone number. 
+
 
 ## Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
