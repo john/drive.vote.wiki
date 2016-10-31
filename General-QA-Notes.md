@@ -38,6 +38,30 @@ Roles include:
 
 Testing should ensure that create, reload, update, and delete (CRUD) functionality works.
 
+## Schedule a ride
+To test signing up for a ride:
+
+1. Voter - unique (cell) number and email address
+2. Admin, Super Admin, or Dispatch - an account to access the ride zone's dispatch mode.
+
+### Form
+After creating a ride zone, use the schedule like to sign up. Should be similar to: 
+https://dev.drive.vote/ride/[ride zone slug]
+
+* Test sending the following message from the voter/ride account:
+ * no name; name more than 50 characters; less than 50 characters
+ * no address; valid address; invalid address
+ * no city; valid city; invalid city
+ * no phone number; valid phone number - e.g. (555) 555-5555, 555-555-5555, 5555555555; invalid phone number
+ * no email address; valid email address, duplicate email address; invalid email address
+* Verify each of the following:
+ * On successful scheduling, the user is taken to a landing page that will show their information
+ * On successful scheduling, the user would receive text message informing them ride is scheduled
+ * On successful scheduling, the user information would be correct in the dispatch dashboard
+ * On failure, there would be an informative error message helping the user make changes so they could successfully create a ride.
+
+Testing should be performed in English and Español.
+
 
 ## Bot & Voter/Rider Communication
 
@@ -55,7 +79,7 @@ If the address field for the voter is let blank or malformed at the time of sche
 
 **Scheduling a ride**
 * Verify each of the following:
- * Upon scheduling a ride the voter should get a text message informing them they are signed up 
+ * Upon scheduling a ride the voter should get a text message informing them they are signed up
 
 
 ### Reminder of ride
