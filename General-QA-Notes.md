@@ -19,7 +19,7 @@ The following query will show issues that are closed that need to be tested:
  * This is the test site. All testing should be done on this site.
 * Drive to Vote (Production)
  * https://www.drive.vote
- * This is production site; no testing should be performed on this site. Only spot checks can be performed by express permission from John McGrath.
+ * This is production site; no testing should be performed on this site that would impact user experience. Be careful and conservative when testing on the production site.
 * Drive to Vote - Information
  * https://info.drive.vote
  * This site contains information about dev.drive.vote. There should be no testing performed on this site.
@@ -69,7 +69,7 @@ Fifteen (15) minutes before a pick the bot will text the driver/voter. The follo
 * Verify each of the following:
  * Upon confirmation the voter/rider should get a text message informing them the a driver will be assigned 
  * The dispatch app conversation will track the response from the voter/app
- * The dispatch app will have an alert informing them a driver should be assigned
+ * The dispatch app will be in Talking tab informing them a driver should be assigned
 
 **Reschedule**
 * Test sending the following message from the voter/ride account:
