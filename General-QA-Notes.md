@@ -7,7 +7,7 @@ There are two (2) labels for tracking QA testing:
 * QA verified
  * Typically a bug that is already closed and fixes in place. This label is used once a issue is verified using the Expected Results. 
 
-If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results.
+If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results. "QA blocked" is used in addition to "QA required" to track when a closed issue cannot be verified because another issue is open and impacting functionality.
 
 The following query will show issues that are closed that need to be tested:
 * is:issue is:closed label:"QA required" 
