@@ -34,6 +34,15 @@ Roles include:
 * Super Admin - Authenticated user that is able to control various aspects of DtV and its data
 * Voter - Authenticated user that is looking for a free ride
 
+
+# Setting up multiple phone numbers for testing
+Testing the app sometimes requires multiple working cell phone numbers in order to text back and forth. Here are  some apps that can provide additional numbers:
+* TextNow - app for iPhone and Android
+* Google Numbers
+
+If you are testing random creation of accounts and don't need to test the communication, you can use (555) numbers - e.g. 555-555-3958.
+
+
 # Quick Things To Do For testing
 
 Testing should ensure that create, reload, update, and delete (CRUD) functionality works.
@@ -135,6 +144,32 @@ If you are experiencing issues and not receiving text messages, you may have bee
 ## Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
 
+
+## Drive the Vote sign up
+Each "Volunteer to for [city]" should be tested to ensure they work. Links are similar to https://dev.drive.vote/volunteer/[ride zone slug] - e.g. https://dev.drive.vote/volunteer/dayton
+
+* Test sending the following message from the driver account:
+ * no name; name more than 50 characters; less than 50 characters
+ * no address; valid address; invalid address
+ * no city; valid city; invalid city
+ * no phone number; valid phone number - e.g. (555) 555-5555, 555-555-5555, 5555555555; invalid phone number
+ * no email address; valid email address, duplicate email address; invalid email address
+ * no car; valid car; invalid car
+ * no password; valid password; invalid password
+* Verify each of the following:
+ * On successful scheduling, the user is taken to a landing page that will show their information and says thank you
+ * On successful scheduling, the user would receive text message informing them to confirm their cell number
+ * On successful scheduling, the user information would be in the Admin > Drivers.
+ * On failure, there would be an informative error message helping the user make changes so they could successfully create a ride.
+
+Testing should be performed in English and Español.
+
+### Driving app
+Once a driver is sign up, log into Admin > Drivers and make the driver available. Next go add the ride zone and add the driver to that zone.
+
+Once driver in the ride, log into the site as the driver and ensure you can enable geolocation and start driving.
+
+
 # X-Code and Simulator
 The following link may be beneficial: http://www.macinstruct.com/node/494
 
@@ -144,7 +179,3 @@ Depending on what version of X-Code you are using Simulator may have moved from 
 * Florida 5th cd
  * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
 
-
-## API
-* https://dev.drive.vote/api/1/ride_zones/[#]/conversations
-* https://dev.drive.vote/api/1/ride_zones/[#]/drivers
