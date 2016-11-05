@@ -1,0 +1,55 @@
+The following outlines testing for the Drive The Vote (DtV).
+
+## Git Labels
+There are two (2) labels for tracking QA testing:
+* QA required
+ * This label informs the developers and QA engineers that test should be performed after an issue is resolved. The steps to verify an issue should be included in the Expected Results.
+* QA verified
+ * Typically a bug that is already closed and fixes in place. This label is used once a issue is verified using the Expected Results. 
+
+If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results. "QA blocked" is used in addition to "QA required" to track when a closed issue cannot be verified because another issue is open and impacting functionality.
+
+The following query will show issues that are closed that need to be tested:
+* is:issue is:closed label:"QA required" 
+
+
+#Scope of Sites
+* Drive to Vote (Development)
+ * https://dev.drive.vote
+ * This is the test site. All testing should be done on this site.
+* Drive to Vote (Production)
+ * https://www.drive.vote
+ * This is production site; no testing should be performed on this site that would impact user experience. Be careful and conservative when testing on the production site.
+* Drive to Vote - Information
+ * https://info.drive.vote
+ * This site contains information about dev.drive.vote. There should be no testing performed on this site.
+
+# Roles
+
+Roles include:
+* Unauthenticated user - this is a casual browser that is no logged in
+* Driver - Authenticated user that is a driver
+* Dispatcher - Authenticated user that is coordinating a ride zone
+* Admin - Authenticated user that is managing ride zones
+* Super Admin - Authenticated user that is able to control various aspects of DtV and its data
+* Voter - Authenticated user that is looking for a free ride
+
+
+# Setting up multiple phone numbers for testing
+Testing the app sometimes requires multiple working cell phone numbers in order to text back and forth. Here are  some apps that can provide additional numbers:
+* TextNow - app for iPhone and Android
+* Google Numbers
+
+If you are testing random creation of accounts and don't need to test the communication, you can use (555) numbers - e.g. 555-555-3958.
+
+If you are experiencing issues and not receiving text messages, you may have been blacklisted. From your voter cell message "START" to the ride zone number.
+
+
+# X-Code and Simulator
+The following link may be beneficial: http://www.macinstruct.com/node/494
+
+Depending on what version of X-Code you are using Simulator may have moved from [package contents] > Applications to [package contents] > Developer > Applications
+* Las Vegas, NV
+ * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
+* Florida 5th cd
+ * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
