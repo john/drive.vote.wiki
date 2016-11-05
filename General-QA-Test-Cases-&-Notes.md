@@ -161,6 +161,15 @@ Create multiple users accounts one for each role. A user can only be granted the
   * Able to send a text to a voter
   * Able to update voter information in conversation
  * Able to schedule a new ride
+ * Able to view the ride zone in "admin"
+  * Able to edit ride zone and save
+  * Able to Add a new driver
+  * Able to Remove an existing driver
+  * Able to Add a new dispatcher
+  * Able to Remove an existing dispatcher
+  * Able to Add a new zone admin
+  * Able to Remove an existing zone admin
+
 
 ## Drive the Vote sign up
 Each "Volunteer to for [city]" should be tested to ensure they work. Links are similar to https://dev.drive.vote/volunteer/[ride zone slug] - e.g. https://dev.drive.vote/volunteer/dayton
