@@ -42,6 +42,7 @@ Testing the app sometimes requires multiple working cell phone numbers in order 
 
 If you are testing random creation of accounts and don't need to test the communication, you can use (555) numbers - e.g. 555-555-3958.
 
+If you are experiencing issues and not receiving text messages, you may have been blacklisted. From your voter cell message "START" to the ride zone number.
 
 # Quick Things To Do For testing
 
