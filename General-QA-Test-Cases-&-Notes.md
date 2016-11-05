@@ -145,6 +145,22 @@ If you are experiencing issues and not receiving text messages, you may have bee
 ## Roles
 Create multiple users accounts one for each role. A user can only be granted the Super Admin role by another Super Admin (so track down an existing Super Admin to help you get you account going).
 
+**Dispatcher Role** 
+* Verify each of the following:
+ * Upon logging in user is redirected to dispatcher
+ * Able to open a conversation
+ * Able to send a text to a voter
+ * Able to update voter information in conversation
+ * Able to schedule a new ride
+
+**Zone Admin Role** 
+* Verify each of the following:
+ * Upon logging in user is redirected to Zone Admin area
+ * Able to open Dispatcher
+  * Able to open a conversation
+  * Able to send a text to a voter
+  * Able to update voter information in conversation
+ * Able to schedule a new ride
 
 ## Drive the Vote sign up
 Each "Volunteer to for [city]" should be tested to ensure they work. Links are similar to https://dev.drive.vote/volunteer/[ride zone slug] - e.g. https://dev.drive.vote/volunteer/dayton
