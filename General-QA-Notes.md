@@ -1,5 +1,12 @@
 The following outlines testing for the Drive The Vote (DtV).
 
+# DtV Testing Party
+Schedule a ride:
+https://dev.drive.vote/ride/berkeley-ca
+
+Volunteer to Driver:
+https://dev.drive.vote/driving
+
 ## Git Labels
 There are two (2) labels for tracking QA testing:
 * QA required
