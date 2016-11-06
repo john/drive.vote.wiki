@@ -14,7 +14,7 @@ The following query will show issues that are closed that need to be tested:
 
 # Issue/Bug Writing
 Here is the template for reporting issues:
-`
+
     **Description**
 
 
@@ -36,7 +36,7 @@ Here is the template for reporting issues:
 
 
     **Expected Results**
-`
+
 
 It may be helpful to screen shot any issues that are seen.
 
