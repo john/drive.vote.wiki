@@ -80,3 +80,5 @@ Depending on what version of X-Code you are using Simulator may have moved from 
  * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
 * Florida 5th cd
  * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
+* Berkley, CA
+ * 37.8716 / -122.2727
