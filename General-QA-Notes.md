@@ -12,6 +12,33 @@ If an issue is closed with the "QA required" label but is still reproducible or 
 The following query will show issues that are closed that need to be tested:
 * is:issue is:closed label:"QA required" 
 
+# Issue/Bug Writing
+Here is the template for reporting issues:
+`**Description**
+
+
+
+
+**Version**
+unknown
+https://dev.drive.vote
+
+
+
+
+**Steps**
+
+
+
+
+**Actual Results**
+
+
+
+
+**Expected Results**`
+
+It may be helpful to screen shot any issues that are seen.
 
 #Scope of Sites
 * Drive to Vote (Development)
