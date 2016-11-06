@@ -14,29 +14,29 @@ The following query will show issues that are closed that need to be tested:
 
 # Issue/Bug Writing
 Here is the template for reporting issues:
-`**Description**
+`
+    **Description**
+
+
+    **Version**
+    unknown
+    https://dev.drive.vote
 
 
 
 
-**Version**
-unknown
-https://dev.drive.vote
+    **Steps**
 
 
 
 
-**Steps**
+    **Actual Results**
 
 
 
 
-**Actual Results**
-
-
-
-
-**Expected Results**`
+    **Expected Results**
+`
 
 It may be helpful to screen shot any issues that are seen.
 
