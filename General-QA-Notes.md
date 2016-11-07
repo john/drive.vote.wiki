@@ -79,10 +79,13 @@ Testing the app sometimes requires multiple working cell phone numbers in order 
 * TextNow - app for iPhone and Android
 * Google Numbers
 
-If you are testing random creation of accounts and don't need to test the communication, you can use (555) numbers - e.g. 555-555-3958.
+If you are testing random creation of accounts and don't need to test the communication, you can use 555 exchange numbers (###-555-####) - e.g. 440-555-3958. Some 555 exchange numbers are valid.
+
+Area code 555 is a real area code; do not use numbers like 555-###-#### because they are valid numbers and may send unwanted texts to people.
 
 If you are experiencing issues and not receiving text messages, you may have been blacklisted. From your voter cell message "START" to the ride zone number.
 
+It should also be noted that sending "cancel" will blacklist your number from our messaging service.
 
 # X-Code and Simulator
 The following link may be beneficial: http://www.macinstruct.com/node/494
