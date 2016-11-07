@@ -88,5 +88,9 @@ Depending on what version of X-Code you are using Simulator may have moved from 
  * 36.1699 / -115.1398 (36.1699° N, 115.1398° W)
 * Florida 5th cd
  * 28.5383 / -81.3792 ( 28.5383° N, 81.3792° W)
-* Berkley, CA
- * 37.8716 / -122.2727
+* Berkeley, CA
+ * 37.8716 / -122.2727 ( 37.8716° N, 122.2727° W)
+
+When testing, driver should have a small spread on the map in order to see all the drivers. To achieve this we need to modify the latitude and longitude between 0.001-0.005 degrees.
+
+If testing Berkeley, CA 37.8716 / -122.2727, the latitude/longitude that would get entered into custom location would be 37.8726 / -122.2747.
