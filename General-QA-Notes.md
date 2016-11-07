@@ -12,7 +12,11 @@ There are two (2) labels for tracking QA testing:
 * QA required
  * This label informs the developers and QA engineers that test should be performed after an issue is resolved. The steps to verify an issue should be included in the Expected Results.
 * QA verified
- * Typically a bug that is already closed and fixes in place. This label is used once a issue is verified using the Expected Results. 
+ * Typically a bug that is already closed and fixes in place. This label is used once a issue is verified using the Expected Results.
+* QA blocked
+ * When an issue is blocked by an existing open issue. The blocking issue should be noted in a blocked issue's comment.
+* QA investigate
+ * This label is for open issues when an engineer is requiring additional information or further investigation
 
 If an issue is closed with the "QA required" label but is still reproducible or does not meet all the expected results, the issue should be reopened and the label left at " QA required"; add a comment explaining what was tested and the current actual results. "QA blocked" is used in addition to "QA required" to track when a closed issue cannot be verified because another issue is open and impacting functionality.
 
