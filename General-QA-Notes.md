@@ -18,6 +18,7 @@ If an issue is closed with the "QA required" label but is still reproducible or 
 
 The following query will show issues that are closed that need to be tested:
 * is:issue is:closed label:"QA required" 
+* https://github.com/john/drive.vote/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed%20label%3A%22QA%20required%22%20
 
 # Issue/Bug Writing
 Here is the template for reporting issues:
