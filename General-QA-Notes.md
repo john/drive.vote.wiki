@@ -5,7 +5,7 @@ Schedule a ride:
 https://dev.drive.vote/ride/berkeley-ca
 
 Volunteer to Driver:
-https://dev.drive.vote/driving
+https://dev.drive.vote/volunteer/berkeley-ca
 
 ## Git Labels
 There are two (2) labels for tracking QA testing:
