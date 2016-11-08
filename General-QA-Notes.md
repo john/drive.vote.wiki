@@ -109,3 +109,5 @@ If having issue in iOS Safari:
 * General > Safari > Clear history and web site data
 
 NOTE: test was only performed on Safari, not Chrome
+
+NOTE: in live environments there may be issues with the app trying to use cellular data while the user is on a call.
