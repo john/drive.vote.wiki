@@ -1,3 +1,5 @@
+### Deploying
+`heroku ps:scale web=1` (to solve: http://blog.anthonyringoet.be/heroku-no-web-processes-running/)
 ### Database
 `heroku pg:reset DATABASE` <-- be careful, destructive  
 `heroku run rake db:migrate`  
