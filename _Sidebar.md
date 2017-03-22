@@ -1,4 +1,4 @@
-* [**Configuring Local QA](Configuring-a-local-QA-environment-for-testing)
+* [**Configuring Local QA**](Configuring-a-local-QA-environment-for-testing)
 * [**General QA Notes**](General-QA-Notes)
 * [**General QA Test Case Scenarios**](General-QA-Test-Case-Scenarios)
 * [**Buying and Configuring Twilio Numbers**](Buying-and-Configuring-Twilio-Numbers)
